@@ -1,7 +1,7 @@
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Dashboard from "./pages/Dashboard";
 import Layout from "./pages/Layout";
-import Admin from "./pages/admin";
+import Admin from "./pages/Admin";
 import Course from "./pages/Course";
 import Batch from "./pages/Batch";
 import Student from "./pages/Student";
